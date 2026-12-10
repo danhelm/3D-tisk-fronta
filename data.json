@@ -37,7 +37,7 @@
     "color": "fialová oranžová modrá",
     "notes": "dárek",
     "delivery": "páralová 5.A",
-    "status": "Čeká"
+    "status": "Hotovo"
   },
   {
     "created": "2026-11-25 14:51:41",
@@ -187,6 +187,76 @@
     "color": "šedou",
     "notes": "nan",
     "delivery": "jindra 5.a",
+    "status": "Čeká"
+  },
+  {
+    "created": "2026-12-09 14:51:01",
+    "email": "anonymní",
+    "name": "krabička",
+    "model": "https://www.tinkercad.com/things/aObljejcXRb-krabicka-bila/edit?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard",
+    "color": "černá",
+    "notes": "nan",
+    "delivery": "Nicole Pustinová 7.B",
+    "status": "Čeká"
+  },
+  {
+    "created": "2026-12-09 14:56:53",
+    "email": "anonymní",
+    "name": "auto na gumičku ",
+    "model": "inkercad.com/things/bQ8YEKMgowZ-auto/edit?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard",
+    "color": "růžovou",
+    "notes": "nan",
+    "delivery": "Páralová 5.A",
+    "status": "Čeká"
+  },
+  {
+    "created": "2026-12-09 15:01:53",
+    "email": "anonymní",
+    "name": "krabička",
+    "model": "https://www.tinkercad.com/things/aObljejcXRb-krabicka-cerna/edit?returnTo=%2Fthings%2FaObljejcXRb-krabicka-cerna",
+    "color": "černá",
+    "notes": "nan",
+    "delivery": "Pustinová 7.b",
+    "status": "Čeká"
+  },
+  {
+    "created": "2026-12-09 14:59:19",
+    "email": "anonymní",
+    "name": "autíčko na gumičku",
+    "model": "https://www.tinkercad.com/things/1lbqnME7AAV-auticko-na-gumicku/edit?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard",
+    "color": "zlatá hnědá",
+    "notes": "nan",
+    "delivery": "jindra 5.a",
+    "status": "Čeká"
+  },
+  {
+    "created": "2026-12-09 15:22:40",
+    "email": "anonymní",
+    "name": "karlštejn",
+    "model": "https://www.tinkercad.com/things/irNmU9XlmSq/edit",
+    "color": "zelená",
+    "notes": "nan",
+    "delivery": "5.b ondra",
+    "status": "Čeká"
+  },
+  {
+    "created": "2026-12-09 15:26:02",
+    "email": "anonymní",
+    "name": "haradzzle",
+    "model": "https://www.tinkercad.com/things/4FgBjUfA112/edit?returnTo=%2Fclassrooms%2Fh4Sk6uhEbr5%2Factivities%2F9m3AbSHLbwF",
+    "color": "hnědou",
+    "notes": "nan",
+    "delivery": "6.C Walter ",
+    "status": "Čeká"
+  },
+  {
+    "created": "46366.483125",
+    "email": "anonymní",
+    "name": "star",
+    "model": "downloads",
+    "color": "je fuk",
+    "notes": "límec?",
+    "delivery": "IT",
     "status": "Čeká"
   }
 ]
