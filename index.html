@@ -66,6 +66,22 @@ fetch("data.json")
 .then(r => r.json())
 .then(data => {
 
+    // Seřazení zakázek podle stavu
+    // Hotové výtisky budou vždy první
+
+    data.sort((a, b) => {
+
+        if (a.status === "Hotovo" && b.status !== "Hotovo") {
+            return -1;
+        }
+
+        if (a.status !== "Hotovo" && b.status === "Hotovo") {
+            return 1;
+        }
+
+        return 0;
+    });
+
     let html = "";
 
     data.forEach(item => {
